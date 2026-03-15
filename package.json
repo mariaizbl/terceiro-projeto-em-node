@@ -1,0 +1,25 @@
+{
+  "name": "terceiro-projeto-em-node-1",
+  "version": "1.0.0",
+  "description": "projeto para exemplificar validações de dados no lado do servidor",
+  "homepage": "https://github.com/mariaizbl/terceiro-projeto-em-node#readme",
+  "bugs": {
+    "url": "https://github.com/mariaizbl/terceiro-projeto-em-node/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mariaizbl/terceiro-projeto-em-node.git"
+  },
+  "license": "ISC",
+  "author": "Maria Izabel",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.19.0"
+  }
+}
